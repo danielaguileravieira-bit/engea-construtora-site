@@ -1,28 +1,12 @@
-# Engea — site institucional (primeira versão)
+# ENGEA INC.
 
-Protótipo estático responsivo para a Engea Construtora e Incorporadora, com identidade azul e branca, serviços, projeto em destaque, experiência, contato e formulários de orçamento e trabalhe conosco.
+Site institucional estático para a ENGEA INC. · Incorporadora & Imobiliária em Campinas e Região Metropolitana.
 
-## Arquivos
+## Revisão da reformulação
 
-- index.html: conteúdo e estrutura da página.
-- styles.css: identidade visual e layout responsivo.
-- script.js: navegação móvel, formulários por e-mail e ano do rodapé.
-- assets/: conceito de logo aprovado e fotos do case identificado publicamente como Associação de Moradores Campinas.
+A versão de origem é `bac77208dedb0f233e229b1428299407fc617cb8`. Na origem, o fluxo `.github/workflows/pages.yml` publicava via GitHub Actions a partir de `main`, com o domínio configurado em `CNAME`.
 
-## Formulários
-
-Os formulários validam os campos e abrem um rascunho para contato@engeaconstrutora.com.br. O visitante ainda precisa revisar e enviar a mensagem. Para currículos, o arquivo deve ser anexado manualmente ao rascunho. Antes de publicar como formulário de envio direto, integrar e configurar um endpoint seguro ou serviço de formulários, política de privacidade aprovada e recebimento de anexos.
-
-## Conteúdo e produção
-
-- O case fotográfico está identificado publicamente como obra para a Associação de Moradores Campinas, conforme instrução da empresa.
-- Confirmar autorização para publicar os nomes de clientes e empreendimentos.
-- Revisar os textos descritivos de incorporação, loteamento, construção residencial e reformas.
-- Acrescentar a política de privacidade oficial.
-- Os dois vídeos recebidos não foram incluídos: não foi possível verificar seu conteúdo nesta etapa. Se aprovados depois, podem entrar como vídeo de obra sem áudio, com controles de reprodução e carregamento otimizado.
-- Preparar e aprovar a versão vetorial final do logo a partir do conceito PNG.
-
-## Publicação
-
-Esta pasta contém uma primeira versão para revisão e importação. A publicação no domínio atual depende de identificar a hospedagem e o repositório ou painel que administra engeaconstrutora.com.br. Nenhuma configuração de domínio, DNS ou hospedagem foi alterada.
-
+- Abra `index.html` em um navegador para revisar a versão desta branch. O protótipo funciona diretamente com os arquivos locais.
+- Edite ou reordene os imóveis em `imoveis.js`. Preserve o vínculo com as imagens em `assets/` ao modificar o catálogo.
+- As imagens `residencia-*.jpg` são ilustrativas, geradas por IA. Os dados dos imóveis são fictícios. As fotografias JPEG da galeria de incorporação pertencem ao acervo original.
+- Antes do lançamento, obter aprovação da prévia e confirmar o CRECI aplicável, os dados empresariais, a política de privacidade e a operação dos canais de contato.
