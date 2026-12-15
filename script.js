@@ -64,7 +64,8 @@ imoveis.forEach((item, index) => {
   button.addEventListener("click", () => openDetails(item));
   body.append(
     info,
-    element("p", "catalog-location", locationLabel(item)), element("p", "", summary(item)), button
+    element("p", "catalog-location", locationLabel(item)), element("p", "", summary(item)),
+    element("p", "catalog-location", "Indisponível"), button
   );
   property.append(picture, body);
   catalog.append(property);
