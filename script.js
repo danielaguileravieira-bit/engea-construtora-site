@@ -63,7 +63,7 @@ imoveis.forEach((item, index) => {
   button.setAttribute("aria-label", `Visualizar detalhes da ${item.nome}`);
   button.addEventListener("click", () => openDetails(item));
   body.append(
-    element("p", "eyebrow", "Imóvel demonstrativo"), info,
+    info,
     element("p", "catalog-location", locationLabel(item)), element("p", "", summary(item)), button
   );
   property.append(picture, body);
