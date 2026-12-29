@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site files
@@ -32,4 +34,10 @@ jobs:
       - name: Deploy to Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
+      - name: Notify IndexNow of changed pages
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          INDEXNOW_KEY: e591edadaf7e8696e172879fb8168fae
+          BEFORE_SHA: ${{ github.event.before }}
+        run: python3 .github/scripts/indexnow.py
